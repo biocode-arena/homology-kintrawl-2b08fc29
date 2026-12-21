@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "2b08fc291eb8efaf4b8c9965289785defa53a8acf5d193a80e203a735917c521",
+  "bench": "homology",
+  "provenance": {
+    "backend": "claude",
+    "cli_version": "2.1.354 (Claude Code)",
+    "context": "none",
+    "development_id": "20261221T125825065421_homology_claude_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "9c9fa38b5f83cb13f34c0b4d76f4d3206a40f88939b1c682d704d51a0e15c723",
+    "mode": "agent",
+    "model": "claude-opus-5-6",
+    "prompt_sha256": "348b85004cd2e0cd0ba4afe2723b2a73c77689f4172144af65b237046631d12b",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "KinTrawl"
+}
